@@ -4,9 +4,11 @@ Here, you'll find all sorts of content pertaining to Astrocelerate, from roadmap
 
 # Roadmap and Progress
 
+*Last update: January 2, 2026*
+
 ### Short term (0-6 months)
- + [ ] Complete scientific validation test: Reproduce VNRedSat-1A's ECI position in Low-Earth Orbit using [TLE data](https://orbit.ing-now.com/satellite/39160/2013-021b/vnredsat/) and the SGP4 model
- + [ ] Complete the Astrocelerate MVP with accurate CPU physics, GPU-based rendering, and asynchronous scene configuration
+ + [x] Complete scientific validation test: Reproduce VNRedSat-1A's ECI position in Low-Earth Orbit using [TLE data](https://orbit.ing-now.com/satellite/39160/2013-021b/vnredsat/) and the SGP4 model
+ + [x] Complete the Astrocelerate MVP with accurate CPU physics, GPU-based rendering, and asynchronous scene configuration
  + [ ] Launch a stable public release and documentation hub
  + [ ] Begin onboarding early technical users for feedback
  + [ ] Publish a whitepaper detailing the architecture, design philosophy, and use cases
